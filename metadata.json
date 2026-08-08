@@ -1,0 +1,6 @@
+{
+  "name": "دورها - الفرز الذكي للنفايات",
+  "description": "تطبيق دورها للفرز الذكي للنفايات المنزلية بالذكاء الاصطناعي برؤية أمانة منطقة الرياض",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
